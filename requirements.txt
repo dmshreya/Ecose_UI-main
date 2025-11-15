@@ -1,0 +1,12 @@
+streamlit
+pandas
+numpy
+rapidfuzz
+pyspellchecker
+joblib
+scikit-learn
+
+# Optional (visualization)
+matplotlib
+seaborn
+plotly
